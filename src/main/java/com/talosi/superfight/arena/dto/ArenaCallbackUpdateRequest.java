@@ -1,4 +1,4 @@
-package com.talosi.superfight.dto;
+package com.talosi.superfight.arena.dto;
 
 import lombok.AllArgsConstructor;
 import lombok.Getter;
@@ -9,10 +9,6 @@ import lombok.Setter;
 @Setter
 @NoArgsConstructor
 @AllArgsConstructor
-public class ArenaRegisterRequest {
-    private String alias;
-    private String nom;
-    private String prenom;
-    private Integer power;
+public class ArenaCallbackUpdateRequest {
     private String callbackUrl;
 }

@@ -1,4 +1,4 @@
-package com.talosi.superfight.service;
+package com.talosi.superfight.arena.client;
 
 import java.net.URI;
 import java.net.http.HttpClient;
@@ -11,13 +11,13 @@ import org.springframework.http.MediaType;
 import org.springframework.http.client.JdkClientHttpRequestFactory;
 import org.springframework.web.client.RestClient;
 
-import com.talosi.superfight.dto.ArenaCallbackUpdateRequest;
-import com.talosi.superfight.dto.ArenaFight;
-import com.talosi.superfight.dto.ArenaMe;
-import com.talosi.superfight.dto.ArenaParticipant;
-import com.talosi.superfight.dto.ArenaPingResult;
-import com.talosi.superfight.dto.ArenaRegisterRequest;
-import com.talosi.superfight.dto.ArenaRegisterResponse;
+import com.talosi.superfight.arena.dto.ArenaCallbackUpdateRequest;
+import com.talosi.superfight.arena.dto.ArenaFight;
+import com.talosi.superfight.arena.dto.ArenaMe;
+import com.talosi.superfight.arena.dto.ArenaParticipant;
+import com.talosi.superfight.arena.dto.ArenaPingResult;
+import com.talosi.superfight.arena.dto.ArenaRegisterRequest;
+import com.talosi.superfight.arena.dto.ArenaRegisterResponse;
 
 public class ArenaClient {
     private final RestClient client;

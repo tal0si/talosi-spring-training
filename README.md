@@ -14,10 +14,11 @@ ces parties restent à réaliser dans votre application.
      https://github.com/tal0si/talosi-spring-training.git
    ```
 
-2. Copiez le contenu de `src/main/java/com/talosi/superfight/dto/` dans le
-   package `dto` de votre application, et celui de `service/` dans son package
-   `service`. Si vos packages diffèrent, adaptez les déclarations `package` et
-   les imports. Ne remplacez pas des classes existantes sans les comparer.
+2. Copiez le dossier `src/main/java/com/talosi/superfight/arena/` dans votre
+   projet. Le client se trouve dans `com.talosi.superfight.arena.client` et les
+   DTO dans `com.talosi.superfight.arena.dto`. Si votre package racine diffère,
+   adaptez les déclarations `package` et les imports. Ne remplacez pas des
+   classes existantes sans les comparer.
 3. Le kit utilise Java 21+, Spring Boot 4 avec `spring-boot-starter-webmvc` et
    Lombok, comme le projet de l'atelier. Activez le traitement des annotations
    Lombok dans votre IDE et votre build.

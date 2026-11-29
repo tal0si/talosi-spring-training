@@ -1,4 +1,4 @@
-package com.talosi.superfight.service;
+package com.talosi.superfight.arena.client;
 
 public class ArenaApiException extends RuntimeException {
     private final int status;

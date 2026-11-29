@@ -1,4 +1,4 @@
-package com.talosi.superfight.dto;
+package com.talosi.superfight.arena.dto;
 
 import java.util.List;
 
